@@ -11,7 +11,7 @@ from scipy.stats import norm
 spy = yf.Ticker("SPY")
 POSITION_STRIKE = 717.0
 VALUATION_DATE = date.today()
-#VALUATION_DATE = date(2026, 12, 3)
+#VALUATION_DATE = date(2026, 12, 4)
 
 hist = spy.history(period="1d")
 
